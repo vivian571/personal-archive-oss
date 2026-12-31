@@ -1,0 +1,1 @@
+{"card_types":["bookmark"],"exclude_keys":["private","draft-secret"],"roots":[{"extensions":[".md"],"path":"examples/content/articles","type":"article"},{"extensions":[".md",".txt"],"path":"examples/content/notes","type":"note"}],"site_title":"My Personal Archive"}

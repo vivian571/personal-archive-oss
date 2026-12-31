@@ -1,0 +1,1 @@
+Reading note example. Plain text files are indexed too.
