@@ -1,0 +1,8 @@
+# Generated / personal data — never commit these
+archive.db
+CATALOG.md
+site/
+config.json
+__pycache__/
+*.pyc
+.env
